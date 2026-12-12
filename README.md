@@ -22,19 +22,6 @@ A platform that detects forged documents for a higher-education government entit
 **🏛️ Enterprise solutions and delivery**
 Client-facing solution architecture and delivery for public and private sector enterprises, from first scoping through to production.
  
-## 🛠️ Open-source and personal projects
- 
-| Project | What it is | Stack |
-|---|---|---|
-| [ExpenSense](https://github.com/praharsh05/ExpenSense) | Expense management for SMEs: OCR on receipts, auto-approval, signature-based fraud checks, PDF reports | Django, OCR |
-| [Gemini Quizify](https://github.com/praharsh05/Gemini-quizify) | Turns uploaded PDFs into quizzes, with feedback and explanations, using RAG | LangChain, Vertex AI, ChromaDB |
-| [Simplify](https://github.com/praharsh05/ITech-Group) | Open-forum learning platform for students and tutors | Django |
-| [Duelyst 2](https://github.com/praharsh05/Duelyst2-card-game) | Tactical card game on a 9×5 board against an AI opponent | Java |
-| [QuantumBotCore](https://github.com/praharsh05/QuantumBotCore) | Chatbot backend on serverless functions | Firebase, Node.js |
-| [neural_network](https://github.com/praharsh05/neural_network) | A neural network built from scratch | Python, NumPy |
- 
-More at **[praharsh05.github.io/portfolio](https://praharsh05.github.io/portfolio/)**.
- 
 ## 📫 Reach me
  
 - 💬 Ask me about **AI agents, voice AI, data platforms and solution architecture**
